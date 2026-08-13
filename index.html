@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quick Math Quiz</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="quiz-wrapper">
+
+        <div class="quiz-header">
+            <p class="small-title">5 QUESTIONS</p>
+
+            <h1>Quick Math Quiz</h1>
+
+            <p class="subtitle">
+                Test yourself with a few simple math questions.
+            </p>
+        </div>
+
+
+        <form id="quizForm">
+
+
+            <div class="question">
+                <p class="question-number">Question 1</p>
+
+                <h2>How much is 7 + 2?</h2>
+
+                <div class="answers">
+
+                    <label>
+                        <input type="radio" name="question1" value="5">
+                        <span>5</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question1" value="11">
+                        <span>11</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="question1"
+                            value="2"
+                        >
+                        <span>2</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="question1"
+                            value="9"
+                            id="answerOne"
+                        >
+                        <span>9</span>
+                    </label>
+
+                </div>
+            </div>
+
+
+          
+
+            <div class="question">
+                <p class="question-number">Question 2</p>
+
+                <h2>How much is 4 + 3?</h2>
+
+                <div class="answers">
+
+                    <label>
+                        <input type="radio" name="question2" value="4">
+                        <span>4</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="question2"
+                            value="7"
+                            id="answerTwo"
+                        >
+                        <span>7</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question2" value="10">
+                        <span>10</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question2" value="8">
+                        <span>8</span>
+                    </label>
+
+                </div>
+            </div>
+
+
+        
+
+            <div class="question">
+                <p class="question-number">Question 3</p>
+
+                <h2>How much is 6 + 5?</h2>
+
+                <div class="answers">
+
+                    <label>
+                        <input type="radio" name="question3" value="4">
+                        <span>4</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question3" value="9">
+                        <span>9</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="question3"
+                            value="11"
+                            id="answerThree"
+                        >
+                        <span>11</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question3" value="12">
+                        <span>12</span>
+                    </label>
+
+                </div>
+            </div>
+
+
+      
+
+            <div class="question">
+                <p class="question-number">Question 4</p>
+
+                <h2>How much is 4 + 6?</h2>
+
+                <div class="answers">
+
+                    <label>
+                        <input type="radio" name="question4" value="12">
+                        <span>12</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question4" value="8">
+                        <span>8</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question4" value="7">
+                        <span>7</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="question4"
+                            value="10"
+                            id="answerFour"
+                        >
+                        <span>10</span>
+                    </label>
+
+                </div>
+            </div>
+
+
+    
+
+            <div class="question">
+                <p class="question-number">Question 5</p>
+
+                <h2>How much is 3 + 6?</h2>
+
+                <div class="answers">
+
+                    <label>
+                        <input type="radio" name="question5" value="4">
+                        <span>4</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question5" value="8">
+                        <span>8</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="question5"
+                            value="9"
+                            id="answerFive"
+                        >
+                        <span>9</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question5" value="10">
+                        <span>10</span>
+                    </label>
+
+                </div>
+            </div>
+
+
+            <button type="submit" class="btn">
+                Check my answers
+            </button>
+
+
+            <div id="resultBox" class="result-box">
+                <p id="disp"></p>
+
+                <button
+                    type="button"
+                    id="againBtn"
+                    class="again-btn"
+                >
+                    Try again
+                </button>
+            </div>
+
+        </form>
+
+    </main>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
